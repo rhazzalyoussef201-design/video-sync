@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<title>Admin Video Sync</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body style="background:black;color:white;display:flex;justify-content:center;align-items:center;height:100vh;flex-direction:column;">
+
+<div id="loginBox">
+
+<h2>🔐 Admin Login</h2>
+
+<input id="password" type="password" placeholder="Mot de passe">
+
+<button id="loginBtn">Entrer</button>
+
+<p id="error"></p>
+
+</div>
+
+<div id="panel" style="display:none;">
+
+<h1>🎛 CONTROL ADMIN</h1>
+
+<p>Appuie sur ESPACE pour Play / Pause global</p>
+
+<p id="status">Prêt</p>
+
+</div>
+
+<script type="module" src="admin.js"></script>
+
+</body>
+
+</html>
